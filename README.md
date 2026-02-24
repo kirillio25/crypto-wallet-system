@@ -44,4 +44,4 @@ docker compose run artisan db:seed
 
 
 
-123.png
+![Скриншот](123.png)
